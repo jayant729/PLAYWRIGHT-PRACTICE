@@ -26,4 +26,6 @@ test('Complete purchase flow', async ({ page }) => {
 
   await expect(page.locator('.complete-header'))
     .toHaveText('Thank you for your order!');
+
+    //completed the entire thing
 });
